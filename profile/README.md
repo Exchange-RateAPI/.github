@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **Exchange Rate API has joined [AllRatesToday](https://allratestoday.com).** Existing API keys and endpoints (`exchange-rateapi.com/api/*`) keep working unchanged. New signups, docs, and guides now live at [allratestoday.com](https://allratestoday.com).
+
 ## Free Exchange Rate API for 160+ Currencies
 
 [![Powered by Exchange-RateAPI](https://img.shields.io/badge/Powered%20by-Exchange--RateAPI-blueviolet.svg)](https://exchange-rateapi.com)
@@ -26,9 +29,9 @@ curl -H "Authorization: Bearer YOUR_API_KEY" \
 | Language | Package | Install |
 |----------|---------|---------|
 | **JavaScript/TypeScript** | [@exchangerateapi/sdk](https://www.npmjs.com/package/@exchangerateapi/sdk) | `npm i @exchangerateapi/sdk` |
-| **Python** | [exchange-rateapi](https://pypi.org/project/exchange-rateapi/) | `pip install exchange-rateapi` |
+| **Python** | [exchangerateapi](https://pypi.org/project/exchangerateapi/) | `pip install exchangerateapi` |
 | **PHP** | [exchangerateapi/sdk](https://packagist.org/packages/exchangerateapi/sdk) | `composer require exchangerateapi/sdk` |
 
 ### Links
 
-[Website](https://exchange-rateapi.com) | [API Docs](https://exchange-rateapi.com/docs/) | [Get Free API Key](https://exchange-rateapi.com/register/) | [Pricing](https://exchange-rateapi.com/pricing/)
+[Website](https://allratestoday.com) | [API Docs](https://allratestoday.com/docs/) | [Get Free API Key](https://allratestoday.com/register/) | [Pricing](https://allratestoday.com/pricing/)
