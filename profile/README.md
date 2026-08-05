@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> **Exchange Rate API has joined [AllRatesToday](https://allratestoday.com).** Existing API keys and endpoints (`exchange-rateapi.com/api/*`) keep working unchanged. New signups, docs, and guides now live at [allratestoday.com](https://allratestoday.com).
+> **Exchange Rate API has joined [AllRatesToday](https://allratestoday.com).** Existing API keys and endpoints (`exchange-rateapi.com/api/*`) keep working unchanged. New signups, docs, and guides now live at [allratestoday.com](https://allratestoday.com) — which now also serves **official central-bank rates from 24 central banks** (ECB, US Federal Reserve, Bank of England, People's Bank of China, Reserve Bank of India, Central Bank of Sri Lanka, and more) for tax, audit, and compliance work: [coverage map & docs](https://allratestoday.com/central-bank-rates-api/).
 
 ## Free Exchange Rate API for 160+ Currencies
 
@@ -7,7 +7,7 @@
 
 [![API Status](https://img.shields.io/badge/API-Online-brightgreen)](https://exchange-rateapi.com) [![License](https://img.shields.io/badge/license-MIT-blue)](https://github.com/Exchange-RateAPI)
 
-**Exchange Rate API** provides accurate, real-time and historical currency exchange rate data through a simple REST API. Mid-market rates from Reuters/Refinitiv updated every 60 seconds, no markup, no spread.
+**Exchange Rate API** provides accurate, real-time and historical currency exchange rate data through a simple REST API. Mid-market rates from institutional interbank market data, fetched live — no markup, no spread.
 
 ### Quick Start
 
@@ -34,4 +34,4 @@ curl -H "Authorization: Bearer YOUR_API_KEY" \
 
 ### Links
 
-[Website](https://allratestoday.com) | [API Docs](https://allratestoday.com/docs/) | [Get Free API Key](https://allratestoday.com/register/) | [Pricing](https://allratestoday.com/pricing/)
+[Website](https://allratestoday.com) | [API Docs](https://allratestoday.com/docs/) | [API Reference](https://allratestoday.com/api-reference/) | [Central Bank Rates](https://allratestoday.com/central-bank-rates-api/) | [Get Free API Key](https://allratestoday.com/register/) | [Pricing](https://allratestoday.com/pricing/)
