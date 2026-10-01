@@ -7,7 +7,7 @@
 
 [![API Status](https://img.shields.io/badge/API-Online-brightgreen)](https://exchange-rateapi.com) [![License](https://img.shields.io/badge/license-MIT-blue)](https://github.com/Exchange-RateAPI)
 
-**Exchange Rate API** provides accurate, real-time and historical currency exchange rate data through a simple REST API. Mid-market rates from institutional interbank market data, fetched live — no markup, no spread.
+**Exchange Rate API** provides accurate, real-time and historical currency exchange rate data through a simple REST API. Live mid-market rates — no retail spread or markup.
 
 ### Quick Start
 
@@ -26,7 +26,7 @@ curl -H "Authorization: Bearer YOUR_API_KEY" \
 
 ### Official Central Bank Rates
 
-The rates above are **mid-market** — the live interbank midpoint, right for pricing, converters and display. They are not what a tax filing needs. Filings, customs declarations, audits and statutory accounts require the **official rate published by the named central bank** for a given date: fixed, citable, and unchanged after publication.
+The rates above are **mid-market** — the live mid-market midpoint, right for pricing, converters and display. They are not what a tax filing needs. Filings, customs declarations, audits and statutory accounts require the **official rate published by the named central bank** for a given date: fixed, citable, and unchanged after publication.
 
 That API lives on AllRatesToday — **54 central banks and 3 national tax authorities**, over 8 million published rates, the oldest reaching back to 1914. It is not served on the `exchange-rateapi.com` host, but the same account and API key work:
 
