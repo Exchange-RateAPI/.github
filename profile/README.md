@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> **Exchange Rate API has joined [AllRatesToday](https://allratestoday.com).** Existing API keys and endpoints (`exchange-rateapi.com/api/*`) keep working unchanged. New signups, docs, and guides now live at [allratestoday.com](https://allratestoday.com) — which also serves **official published rates from 54 central banks and 3 national tax authorities** for tax, audit, and compliance work: [coverage map & docs](https://allratestoday.com/central-bank-rates-api/).
+> **Exchange Rate API has joined [AllRatesToday](https://allratestoday.com).** Existing API keys and endpoints (`exchange-rateapi.com/api/*`) keep working unchanged. New signups, docs, and guides now live at [allratestoday.com](https://allratestoday.com) — which also serves **official rates from 138 central banks and 66 tax and customs authorities** for tax, audit, and compliance work: [coverage map & docs](https://allratestoday.com/central-bank-rates-api/).
 
 ## Free Exchange Rate API for 160+ Currencies
 
@@ -28,7 +28,7 @@ curl -H "Authorization: Bearer YOUR_API_KEY" \
 
 The rates above are **mid-market** — the live mid-market midpoint, right for pricing, converters and display. They are not what a tax filing needs. Filings, customs declarations, audits and statutory accounts require the **official rate published by the named central bank** for a given date: fixed, citable, and unchanged after publication.
 
-That API lives on AllRatesToday — **54 central banks and 3 national tax authorities**, over 8 million published rates, the oldest reaching back to 1914. It is not served on the `exchange-rateapi.com` host, but the same account and API key work:
+That API lives on AllRatesToday — **138 central banks and 66 tax and customs authorities**, over 11 million published rates, the oldest reaching back to 1914. It is not served on the `exchange-rateapi.com` host, but the same account and API key work:
 
 ```bash
 curl -H "Authorization: Bearer YOUR_API_KEY" \
@@ -58,7 +58,7 @@ curl -H "Authorization: Bearer YOUR_API_KEY" \
 
 Every response carries the institution's own publication date, so a weekend or holiday returns the table that was legally in force (flagged `published_on_requested_date: false`). Pairs a bank does not print directly are computed from its own table and flagged `derived` — an official rate is never confused with one we calculated. Add `?format=csv`, `xml` or `xlsx` for the spreadsheet an auditor asks for.
 
-Coverage spans the ECB, US Federal Reserve (H.10), Bank of England, People's Bank of China, Reserve Bank of India, Bank of Canada, Bank of Japan, Swiss National Bank, Central Bank of Sri Lanka and 45 more, plus HM Revenue & Customs, the US Treasury and Swiss customs (BAZG) for tax work. Each source also has a zero-dependency npm package — see the [coverage map](https://allratestoday.com/central-bank-rates-api/).
+Coverage spans the ECB, US Federal Reserve (H.10), Bank of England, People's Bank of China, Reserve Bank of India, Bank of Canada, Bank of Japan, Swiss National Bank, Central Bank of Sri Lanka and 129 more, plus HM Revenue & Customs, the US Treasury and Swiss customs (BAZG) for tax work. Each source also has a zero-dependency npm package — see the [coverage map](https://allratestoday.com/central-bank-rates-api/).
 
 ### Official SDKs
 
@@ -68,6 +68,13 @@ Coverage spans the ECB, US Federal Reserve (H.10), Bank of England, People's Ban
 | **Python** | [exchangerateapi](https://pypi.org/project/exchangerateapi/) | `pip install exchangerateapi` |
 | **PHP** | [exchangerateapi/sdk](https://packagist.org/packages/exchangerateapi/sdk) | `composer require exchangerateapi/sdk` |
 
-### Links
+### Official exchange rates on AllRatesToday
 
-[Website](https://allratestoday.com) | [API Docs](https://allratestoday.com/docs/) | [API Reference](https://allratestoday.com/api-reference/) | [Central Bank Rates](https://allratestoday.com/central-bank-rates-api/) | [Get Free API Key](https://allratestoday.com/register/) | [Pricing](https://allratestoday.com/pricing/)
+- [Central bank official exchange rates](https://allratestoday.com/central-bank-rates-api/): 138 central banks, each rate with the bank's own publication date
+- [Tax authority exchange rates](https://allratestoday.com/tax-authority-rates-api/): 66 tax and customs authorities, including HMRC, the IRS and the US Treasury
+- [Customs exchange rates](https://allratestoday.com/customs-exchange-rate-api/): the rates customs authorities use for import valuation
+- [Commercial bank exchange rates](https://allratestoday.com/bank-exchange-rate-api/): buy and sell rates from 1,223 banks in 124 countries
+- [Download official rates as Excel or CSV](https://allratestoday.com/download-central-bank-rates/)
+- [Official exchange rates by country](https://allratestoday.com/blog/official-exchange-rates-by-country/)
+- [MCP server for AI agents](https://allratestoday.com/mcp/)
+- [Website](https://allratestoday.com) · [Pricing](https://allratestoday.com/pricing/) · [API docs](https://allratestoday.com/docs/) · [Free API key](https://allratestoday.com/register/) · [AllRates-Today on GitHub](https://github.com/AllRates-Today) · [central-bank-exchange-rates](https://github.com/AllRates-Today/central-bank-exchange-rates)
